@@ -1,0 +1,63 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 40 43% 97%;
+    --foreground: 216 56% 16%;
+    --card: 0 0% 100%;
+    --card-foreground: 216 56% 16%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 216 56% 16%;
+    --primary: 214 62% 24%;
+    --primary-foreground: 42 100% 97%;
+    --secondary: 207 57% 92%;
+    --secondary-foreground: 214 62% 24%;
+    --muted: 45 38% 93%;
+    --muted-foreground: 213 22% 34%;
+    --accent: 152 30% 90%;
+    --accent-foreground: 164 60% 18%;
+    --destructive: 0 72% 48%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 210 28% 84%;
+    --input: 210 28% 84%;
+    --ring: 44 88% 46%;
+    --chart-1: 214 62% 24%;
+    --chart-2: 164 57% 28%;
+    --chart-3: 40 88% 43%;
+    --chart-4: 15 70% 50%;
+    --chart-5: 195 62% 35%;
+    --radius: 1rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-space-grotesk), sans-serif;
+    background-image:
+      radial-gradient(circle at top left, rgba(214, 174, 47, 0.16), transparent 30%),
+      radial-gradient(circle at top right, rgba(20, 85, 140, 0.14), transparent 26%),
+      linear-gradient(180deg, rgba(255, 255, 255, 0.85), rgba(247, 243, 234, 0.96));
+    background-attachment: fixed;
+  }
+
+  code,
+  pre,
+  kbd {
+    font-family: var(--font-ibm-plex-mono), monospace;
+  }
+
+  ::selection {
+    background: rgba(214, 174, 47, 0.28);
+  }
+}
